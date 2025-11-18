@@ -1,0 +1,22 @@
+part of 'favorite_bloc.dart';
+
+sealed class FavoriteEvent extends Equatable {
+  const FavoriteEvent();
+
+  @override
+  List<Object> get props => [];
+}
+
+final class GetFavoriteEvent extends FavoriteEvent {}
+
+final class AddFavoriteEvent extends FavoriteEvent {
+  final Character character;
+
+  const AddFavoriteEvent({required this.character});
+}
+
+final class DeleteFavoriteEvent extends FavoriteEvent {
+  final String characterId;
+
+  const DeleteFavoriteEvent({required this.characterId});
+}
